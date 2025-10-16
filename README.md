@@ -17,6 +17,8 @@ A powerful desktop application for searching and highlighting multiple terms sim
 ## 📸 Screenshot
 
 ![App Interface](screenshot.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/534d6676-710a-4796-b5d7-baeef8d44cb6" />
+
 
 ## 🚀 Installation
 
@@ -108,4 +110,4 @@ PyMuPDF>=1.23.0
 
 After publishing, your link will be:
 ```
-https://github.com/YOUR_USERNAME/pdf_multi_search
+https://github.com/Naseem030583/pdf_multi_search
